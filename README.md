@@ -3,7 +3,7 @@
 Take a screenshot on your Mac, get a path you can paste straight into a remote Claude Code session.
 
 ![Platform](https://img.shields.io/badge/platform-macOS_14+-blue.svg)
-![License](https://img.shields.io/badge/license-MIT-green.svg)
+![License](https://img.shields.io/badge/license-GPLv3-blue.svg)
 ![Version](https://img.shields.io/badge/version-4.0.1-orange.svg)
 
 > 🪟 **On Windows?** The Windows equivalent is at [**mdrzn/windows-screenshot-uploader**](https://github.com/mdrzn/windows-screenshot-uploader).
@@ -114,4 +114,4 @@ The shell version now lives in [`legacy/`](legacy) for reference, and ready to u
 
 ## 📄 License
 
-MIT — made by [mdrzn](https://github.com/mdrzn).
+GPL-3.0-or-later — made by [mdrzn](https://github.com/mdrzn). See [LICENSE](LICENSE).
